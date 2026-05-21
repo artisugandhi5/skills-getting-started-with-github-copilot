@@ -37,7 +37,11 @@ main {
 
 @media (min-width: 768px) {
   main {
-    grid-template-columns: 2fr 1fr;
+    /* No grid-template-columns on flex! Use gap and section width for layout */
+  }
+  section {
+    flex: 1 1 45%;
+    max-width: 48%;
   }
 }
 
